@@ -1,0 +1,6 @@
+{
+  "name": "VOID MUSIC — Android Studio Project",
+  "description": "Complete native Android Kotlin & Jetpack Compose offline music player project with Media3 ExoPlayer, Room, DataStore, AudioEffects, and Gradle wrapper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

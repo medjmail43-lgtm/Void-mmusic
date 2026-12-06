@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VOID MUSIC</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_playlists">Listas</string>
+    <string name="nav_equalizer">Ecualizador</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="playback_notification_channel_name">Motor de Audio VOID</string>
+    <string name="playback_notification_channel_desc">Controles multimedia y reproducción en segundo plano</string>
+</resources>
